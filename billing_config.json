@@ -1,6 +1,32 @@
 {
-    "company_name": "Orbyte",
-    "tier": "Enterprise",
-    "monthly_subscription_usd": 24510,
-    "trial_period_days": 5
+  "company_name": "Orbyte",
+  "annual_uplift_year_3_percent": 10,
+  "tiers": {
+    "startup": {
+      "trial_period_days": 30,
+      "year_1_discount_usd": 499,
+      "year_2_standard_usd": 799,
+      "year_3_uplift_usd": 879
+    },
+    "growth": {
+      "trial_period_days": 0,
+      "year_1_discount_usd": 5500,
+      "year_2_standard_usd": 7500,
+      "year_3_uplift_usd": 8250
+    },
+    "enterprise": {
+      "trial_period_days": 0,
+      "custom_poc": true,
+      "year_1_discount_usd": 30000,
+      "year_2_standard_usd": 35000,
+      "year_3_uplift_usd": 38500
+    },
+    "scale_giant": {
+      "trial_period_days": 0,
+      "custom_poc": true,
+      "year_1_discount_usd": 45000,
+      "year_2_standard_usd": 50000,
+      "year_3_uplift_usd": 55000
+    }
+  }
 }
