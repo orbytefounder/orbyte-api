@@ -6,7 +6,7 @@
 * **Total Requests Processed:** `94 / 94` (`8.94 req/s`)
 * Failure / Error Rate:** `0.00%` (`0` failed requests)
 * **Core Go Engine Execution Overhead:** `0.06 ms` (`62.65 us` verified live)
-* **Live Help Memory Footprint:** `1.11 MB` (`~14.3 MB` total container RSS)
+* **Live Heap Memory Footprint:** `1.11 MB` (`~14.3 MB` total container RSS)
 * **End-to-End Cross-Container Roadtrip (BD -> US):** `260.37 ms` (min) |`310.07 ms`` (medium) | `345.40` (p90)
 * ---
 * ## 2. Report A: Orbyte vs. Hasura GraphQL Engine
@@ -22,7 +22,7 @@
 | :--- | :--- | :--- | :--- |
 | **Core Gateway Latency** | ~12.00 ms - 15.00 ms (Lua VM & plugin chain) | **0.06 ms (`62.65 μs`)** | **Up to 200x lower gateway overhead** |
 | **Memory Footprint** | ~240.0 MB+ baseline worker bloat | **1.11 MB Live Heap (`~14.3 MB` RSS)** | **~94% smaller memory footprint** |
-| **Security Auth Overhead** | ~1.5 ms -3.0 ms per token lookup | **`<2ns` constent-time Token Guard** | **Zero-allocation auth verification** |
+| **Security Auth Overhead** | ~1.5 ms -3.0 ms per token lookup | **`<2ns` constant-time Token Guard** | **Zero-allocation auth verification** |
 | **External Dependencies** | Requires Postgres/Cassandra cluster | **Single static Go binary, zero DB** | **50%+ lower TCO & instant startup** |
 ---
 ## 4.1-Click Live Verification (For YC Reviewers) Verify it.
