@@ -7,10 +7,10 @@
 * Failure / Error Rate:** `0.00%` (`0` failed requests)
 * **Core Go Engine Execution Overhead:** `0.06 ms` (`62.65 us` verified live)
 * **Live Heap Memory Footprint:** `1.11 MB` (`~14.3 MB` total container RSS)
-* **End-to-End Cross-Container Roadtrip (BD -> US):** `260.37 ms` (min) |`310.07 ms`` (medium) | `345.40` (p90)
+* **End-to-End Cross-Container Roadtrip (BD -> US):** `260.37 ms` (min) |`310.07 ms`` (median) | `345.40` (p90)
 * ---
 * ## 2. Report A: Orbyte vs. Hasura GraphQL Engine
-| Benchmark Metric | Hasura GraphQL Engine (512MB Spec) | Orbyte Pure Golang Gateway (Verified) | Architectural Advantage |
+| Benchmark Metric | Hasura GraphQL Engine (Published Baseline) | Orbyte Pure Golang Gateway (Verified) | Architectural Advantage |
 | :--- | :--- | :--- | :--- |
 | **Core Engine Overhead** | ~85.00 ms (Haskell runtime & AST parsing) | **0.06 ms (`62.65 µs`)** | **>1,000x faster internal routing** |
 | **Base Memory Footprint** | ~185.0 MB - 240.0 MB (High OOM risk) | **1.11 MB Live Heap (`~14.3 MB` RSS)** | **92%+ RAM saved; zero OOM risk** |
@@ -18,7 +18,7 @@
 | **Cloud Infrastructure Cost** | Requires 1GB-2GB+ RAM instances | **Runs smoothly on 512MB micro-nodes** | **50%+ direct cloud compute cost cut** |
 * ---
 ## 3. Report B: Orbyte vs. Kong API Gateway
-| Benchmark Metric | Kong API Gateway (OpenResty / Nginx + Lua) | Orbyte Pure Golang Gateway (Verified) | Architectural Advantage |
+| Benchmark Metric | Kong API Gateway (Published Baseline) | Orbyte Pure Golang Gateway (Verified) | Architectural Advantage |
 | :--- | :--- | :--- | :--- |
 | **Core Gateway Latency** | ~12.00 ms - 15.00 ms (Lua VM & plugin chain) | **0.06 ms (`62.65 μs`)** | **Up to 200x lower gateway overhead** |
 | **Memory Footprint** | ~240.0 MB+ baseline worker bloat | **1.11 MB Live Heap (`~14.3 MB` RSS)** | **~94% smaller memory footprint** |
