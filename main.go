@@ -7,6 +7,7 @@ import (
 	"os"
 	"os/signal"
 	"runtime"
+	"strings"
 	"syscall"
 	"time"
 	)
@@ -15,8 +16,12 @@ func main() {
 	if port == "" {
 		port = "8080"
 		}
-	pool := NewVectorDBPool("https://httpbin.org", 1000)
-	gateway := NewOrbyteGateway(pool)
+    upstreamURL := strings.TrimSpace(os.Getenv("UPSTREAM_URL"))
+ if upstreamURL == "" {
+  upstreamURL = "http://127.0.0.1:11434"
+ }
+ pool := NewVectorDBPool(upstreamURL, 1000)
+   gateway := NewOrbyteGateway(pool)
 	mux := http.NewServeMux()
 	mux.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
 		start := time.Now()
