@@ -27,3 +27,6 @@ Unlike heavy, general-purpose middleware (such as Kong or Hasura) that rely on c
      * **AWS Reserved Bare-Metal Migration:** Move off shared cloud containers to dedicated 3-year reserved instances to slash  global infrastructure costs by up to **70%**.
      * **Enterprise Observability & Edge Routing:** Integrate **Datadog Enterprise** for distributed tracing and **Cloudflare Enterprise (Argo Smart Routing + Advanced WAF)**.
      * **Full-Scale Competitive Benchmarking:** Run reproducible `k6`, `Vegeta`, and Go `pprof` tail-latency (`p50/p95/p99`) benchmarks at 100K+ concurrent requests against general-purpose gateways.
+
+## BYOC Upgrades & Support Policy
+Upgrades pull a new version tag and restart the container with zero database migrations. Security patches and SLA support cover the latest 2 minor versions.
